@@ -1,0 +1,13 @@
+
+streamlit==1.32.0
+pandas==2.2.1
+numpy==1.26.4
+textblob==0.17.1
+vaderSentiment==3.3.2
+deepface==0.0.79
+opencv-python==4.9.0.80
+pillow==10.2.0
+matplotlib==3.8.3
+scikit-learn==1.4.1.post1
+tensorflow==2.15.0
+keras==2.15.0
